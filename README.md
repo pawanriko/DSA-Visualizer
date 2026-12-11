@@ -1,8 +1,16 @@
-# 🚀 DSA Visualizer
+<h1 align="center">🚀 DSA Visualizer</h1>
 
-[![Live demo](https://img.shields.io/badge/live-pawanriko.github.io-2ea44f)](https://pawanriko.github.io/DSA-Visualizer/)
-![Top language](https://img.shields.io/github/languages/top/pawanriko/DSA-Visualizer)
-![Stars](https://img.shields.io/github/stars/pawanriko/DSA-Visualizer?style=social)
+<p align="center"><b>Watch data structures & algorithms move, step by step.</b></p>
+
+<p align="center">
+  <a href="https://pawanriko.github.io/DSA-Visualizer/"><img src="https://img.shields.io/badge/Live%20Demo-F97316?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
+</p>
+
+<img src="screenshots/live.jpg" alt="DSA Visualizer — Bubble Sort animation with swapped elements highlighted" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github)](https://skillicons.dev)
 
@@ -10,7 +18,21 @@ An interactive web-based Data Structures and Algorithms Visualizer built using H
 
 This project helps students understand how common data structures and algorithms work through real-time visual animations, complexity analysis, and interactive controls.
 
-**Live:** [pawanriko.github.io/DSA-Visualizer/](https://pawanriko.github.io/DSA-Visualizer/)
+## Try it live
+
+<table>
+  <tr>
+    <td valign="top">
+
+**🌐 Live:** [pawanriko.github.io/DSA-Visualizer/](https://pawanriko.github.io/DSA-Visualizer/) — no install needed, just open and press Play.
+
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/qr-live.png" alt="QR code to open the DSA Visualizer live demo" width="150" /><br/>
+      <sub><b>Scan to open<br/>on your phone</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
