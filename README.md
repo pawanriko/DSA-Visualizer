@@ -10,6 +10,14 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
 </p>
 
+<p align="center">
+  <img src=".github/images/animated-header.svg" alt="DSA Visualizer animated banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/typing.svg" alt="DSA Visualizer rotating taglines" width="620" />
+</p>
+
 <img src="screenshots/live.jpg" alt="DSA Visualizer — Bubble Sort animation with swapped elements highlighted" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github)](https://skillicons.dev)
@@ -45,6 +53,14 @@ flowchart LR
     Animate --> Panel[Complexity panel<br/>time + space]
 ```
 ---
+
+<p align="center">
+  <img src=".github/images/workflow.svg" alt="DSA Visualizer animated workflow diagram" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/demo.svg" alt="DSA Visualizer animated product demo" width="720" />
+</p>
 
 ## ✨ Features
 
