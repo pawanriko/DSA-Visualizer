@@ -44,14 +44,6 @@ This project helps students understand how common data structures and algorithms
 
 ## How it works
 
-```mermaid
-flowchart LR
-    You([You]) --> Pick[Pick a structure or algorithm]
-    Pick --> Setup[Set up the array / values]
-    Setup --> Engine[Step engine<br/>compares, swaps, moves pointers]
-    Engine --> Animate[DOM animation<br/>bars + pointers move]
-    Animate --> Panel[Complexity panel<br/>time + space]
-```
 ---
 
 <p align="center">
